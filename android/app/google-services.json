@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1020838147520",
+    "firebase_url": "https://sankeroom-default-rtdb.firebaseio.com",
+    "project_id": "sankeroom",
+    "storage_bucket": "sankeroom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020838147520:android:9cc840a43b0667d0388425",
+        "android_client_info": {
+          "package_name": "com.example.sanke_room"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjlN3XiNcBZ3jl_vJXr-mjReHN1opsl_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
